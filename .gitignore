@@ -1,0 +1,60 @@
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+
+# Customer & Database exports (Secret/PII leak prevention)
+*.csv
+*.xlsx
+*.xls
+*.sql
+*.dump
+*.bak
+*.sqlite
+*.sqlite3
+*.db
+*.jsonl
+
+# Logs & Temporary files
+*.log
+logs/
+temp/
+tmp/
+backups/
+
+# User Uploads & Data Directories
+uploads/
+public/uploads/
+storage/
+media/
+user_data/
+exports/
+
+# Kernel Build Artifacts & Large Binaries (GitHub 100MB limit)
+*.img
+*.apk
+*.tar.gz
+*.tar.zst
+*.tar.xz
+*.zip
+!patches/cctv18_patches/*.zip
+AnyKernel3/Image
+AnyKernel3/Image.*
+out/
+out_stock_cfg/
+output/
+stock/
+repack*/
+kernel_platform/
+nm_work/
+*.rej
+*.orig
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
